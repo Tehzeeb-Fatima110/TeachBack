@@ -1,0 +1,6 @@
+{
+  "name": "TeachBack",
+  "description": "Learn by teaching an inquisitive, confused classmate who asks probing follow-up questions and surfaces what you don't really understand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
